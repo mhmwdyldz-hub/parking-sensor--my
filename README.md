@@ -1,4 +1,2 @@
 # parking-sensor--my
-Downloaded from https://wokwi.com/projects/new/esp32
-
-Simulate this project on https://wokwi.com
+https://wokwi.com/projects/482668712967026689
